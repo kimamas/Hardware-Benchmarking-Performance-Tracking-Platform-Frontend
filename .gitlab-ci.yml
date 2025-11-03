@@ -1,0 +1,28 @@
+image: node:16
+
+stages:
+  - build
+  - deploy
+
+build_frontend:
+  stage: build
+  script:
+    - pwd
+    - ls
+    - npm install
+    - npm run build
+  artifacts:
+    paths:
+      - internet-benchmark/build/
+
+
+# deploy_via_ftp:
+#   stage: deploy
+#   image: alpine:latest
+#   before_script:
+#     - apt-get update && apt-get install -y lftp
+#   script:
+#     - lftp -e "set ftp:ssl-allow no; mirror -R internet-benchmark/build /your-remote-directory; quit" -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST
+#     - lftp -e "set ftp:ssl-allow no; put GamerPC/build/libs/*.jar -o /your-remote-directory/backend.jar; quit" -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST
+#   only:
+#     - main
