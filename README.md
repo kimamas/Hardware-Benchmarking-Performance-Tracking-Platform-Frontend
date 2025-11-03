@@ -1,8 +1,39 @@
-# React + Vite
+# Hardware Benchmarking & Performance Tracking Platform - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the **frontend** of the Hardware Benchmarking & Performance Tracking Platform, built to provide users with a clean interface to track, compare, and analyze the performance of CPUs, GPUs, RAM, and other PC components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project Overview
+
+The platform allows users to:
+
+- View benchmark scores of different PC hardware components.
+- Input and save their own hardware configurations.
+- Visualize performance trends with chart.
+
+---
+
+## Features
+
+- Responsive dashboard for hardware benchmarks.
+- Real-time updates from backend API.
+- User-friendly comparison interface.
+- Integration with charts for performance visualization.
+- Input forms to save user configurations.
+
+---
+
+## Tech Stack
+
+- **Frontend Framework:** React.js
+- **Styling:** CSS
+- **API Communication:** Axios
+- **Build Tool:** Vite
+
+---
+
+### Installation
+
+1. Install npm (npm install);
+2. npm run dev;
